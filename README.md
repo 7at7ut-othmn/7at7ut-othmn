@@ -3,7 +3,6 @@
 <p align="center">
   🎓 Étudiant ingénieur en cybersécurité · ISMAGI, Maroc<br/>
   🔐 Passionné par la sécurité des systèmes & le développement d'applications fiables<br/>
-  🇫🇷 En recherche d'une double diplomation en France<br/>
   🌐 <a href="https://7at7ut.com">7at7ut.com</a> · 📧 <a href="mailto:hathoute2004@gmail.com">hathoute2004@gmail.com</a>
 </p>
 
@@ -13,7 +12,6 @@
 
 Je suis étudiant ingénieur en informatique à l'**ISMAGI** (cycle ingénieur, option Informatique), avec une formation solide en cybersécurité, développement logiciel et conception de systèmes. Titulaire d'un Bac Sciences Mathématiques A avec **Mention Très Bien**, j'ai suivi deux ans de classes préparatoires CPGE (MP) avant d'intégrer l'ISMAGI.
 
-Je cherche à approfondir mon expertise à travers une **double diplomation en France**, et je suis à l'aise aussi bien côté sécurité que développement full-stack.
 
 ---
 
@@ -57,11 +55,11 @@ Scanner réseau éducatif en Python pour analyser les ports TCP ouverts et récu
 ### 📦 [Gstock_ismagi](https://github.com/7at7ut-othmn/Gstock_ismagi)
 Application Java Swing pour la gestion des achats, ventes, produits et fournisseurs, avec rapports dynamiques **JFreeChart** et conception UML complète.
 
-### 🌊 [WavesandBalance.com](https://wavesandbalance.com) *(En production)*
+### 🌊 [WavesandBalance.com](https://wavesandbalance.com)
 Site officiel d'un établissement de retraites bien-être et école de surf à Tamraght. Système de réservation dynamique avec gestion des packs et disponibilités.
 
-### 🏄 [SurfandSolcae.com](https://surfandsolcae.com) *(En cours)*
-Conception et développement du site d'un centre de bien-être et école de surf à Tamraght, avec réservation en ligne. Stack : PHP 8.7, HTML, CSS, JS, MariaDB.
+### 🏄 [SurfandSolcae.com](https://surfandsolAce.com)
+Conception et développement du site d'un centre de bien-être et école de surf à Tamraght.
 
 ---
 
