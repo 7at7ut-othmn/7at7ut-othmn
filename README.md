@@ -43,8 +43,6 @@ Je suis étudiant ingénieur en informatique à l'**ISMAGI** (cycle ingénieur, 
 
 ## 🚀 Projets
 
-### 🔍 [unsw-nb15-intrusion-detection](https://github.com/7at7ut-othmn/unsw-nb15-intrusion-detection)
-Système de détection d'intrusion alimenté par l'IA, basé sur Flask et le Machine Learning avec le dataset **UNSW-NB15**.
 
 ### 🔐 [HashBreaker](https://github.com/7at7ut-othmn/HashBreaker)
 CLI de hachage sécurisé de mots de passe — SHA512, PBKDF2, salt aléatoire, vérification timing-safe et export JSON.
@@ -58,7 +56,7 @@ Application Java Swing pour la gestion des achats, ventes, produits et fournisse
 ### 🌊 [WavesandBalance.com](https://wavesandbalance.com)
 Site officiel d'un établissement de retraites bien-être et école de surf à Tamraght. Système de réservation dynamique avec gestion des packs et disponibilités.
 
-### 🏄 [SurfandSolcae.com](https://surfandsolAce.com)
+### 🏄 [SurfandSolace.com](https://surfandsolace.com)
 Conception et développement du site d'un centre de bien-être et école de surf à Tamraght.
 
 ---
