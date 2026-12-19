@@ -85,8 +85,6 @@ Design and development of a hybrid network intrusion detection system combining 
 - SQLite alert storage.
 - Network traffic analysis and classification.
 
-🔗 **GitHub:** https://github.com/7at7ut-othmn/unsw-nb15-intrusion-detection
-
 ---
 
 ## 🔬 3. DFIR & Windows Memory Forensics
@@ -187,33 +185,6 @@ Development of an intelligent server room monitoring and temperature control sys
 
 ---
 
-## ☁️ 10. EFM Cloud Infrastructure
-
-**Docker · Nextcloud · Microsoft Azure · Linux**
-
-Implementation of a collaborative cloud infrastructure.
-
-- Nextcloud deployment.
-- Docker containerization.
-- Azure virtual machine configuration.
-- Linux administration.
-- Service deployment and infrastructure management.
-
----
-
-## 🔐 11. HTTPS & Digital Signature Security Lab
-
-**OpenSSL · TLS · PKI · Cryptography**
-
-- Certificate Authority creation.
-- TLS certificate generation and verification.
-- HTTPS connection validation.
-- Digital document signing.
-- Signature integrity verification.
-- Tampering detection through signature validation.
-
----
-
 # 💻 Software Development Projects
 
 ## 📦 Gstock_ismagi
@@ -229,26 +200,6 @@ Desktop inventory management application.
 - UML system design.
 
 🔗 https://github.com/7at7ut-othmn/Gstock_ismagi
-
----
-
-## 📱 Wavely
-
-**Flutter · Dart · Firebase**
-
-Mobile application development project using Flutter and Firebase.
-
-- Cross-platform application development.
-- Firebase integration.
-- Mobile interface development.
-
----
-
-## 📊 Smart Job Insights
-
-**Python · Streamlit · Data Analysis**
-
-Interactive application for job market data analysis and visualization.
 
 ---
 
